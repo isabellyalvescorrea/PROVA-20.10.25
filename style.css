@@ -1,66 +1,90 @@
 @import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
-#div000{
-    width: 100%;
-        height:8.625rem;
-            display: flex;
-                align-items: center;
-
-                        
-
-}
-
-.div111{
-    margin-left:23rem;
-        margin-bottom:1rem;
-
-}
-
-.div333{
-border: solid 1px #08A4E2;
-    color: #08A4E2;
-        
-}
-   
-.divbutyom1{
-    width:5rem;
-       
-
-}
-
-
-#imgLogo1{
-margin-left: 18.313rem;
-}
-
-
-#imglogo2{
-    width:4.688rem;
-            height:4.688rem;
-}
-
-#hr1{
-   border-top: 1px solid black; /* Define a cor da linha para preto */
-  height: 1px; /* Define a espessura da linha */
-  background-color: black; /* Preenche a linha com a cor preta */
-}
-
 .noticias {
     display: flex;
+    justify-content: space-between;
+    align-items: center;
     background-color: #08A4E2;
     color: white;
     font-size: 3rem;
     font-weight: bold;
     height: 9rem;
-    align-content: center;
+    padding: 0 5rem; /* margem lateral para respiro */
     margin-top: -1rem;
     border-top: solid 1px black;
+    font-family: "Arimo", "Roboto", sans-serif; /* mantém tua fonte */
 }
 
+/* texto “H2B Plásticos / Notícias” */
 .div666 {
     font-size: 1rem;
     display: flex;
-    
+    gap: 0.4rem;
+    align-items: center;
+    color: white;
+    margin-top: 2rem;
+    font-family: "Arimo", "Roboto", sans-serif; /* mantém a fonte */
 }
 
+/* “Notícias Mais Recentes” + campo de busca na mesma linha */
+.noticias-recentes-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 4rem 5rem 2rem 5rem;
+}
 
+.noticias-recentes-container h3 {
+    color: #23678E;
+    font-weight: bold;
+    margin: 0;
+    font-family: "Arimo", "Roboto", sans-serif; /* mantém a mesma fonte */
+}
+
+/* Centraliza a coluna dos cards */
+.cards-container {
+    display: flex;
+    flex-direction: column; /* força ficar um abaixo do outro */
+    align-items: center; /* centraliza horizontalmente */
+    margin-bottom: 4rem;
+    gap: 2rem; /* espaço entre cards */
+}
+
+.cards-container > div {
+    width: 45rem;
+}
+
+#div000,
+#div000 * {
+    all: unset;
+    display: revert;
+    font-family: "Arimo", "Roboto", sans-serif;
+    box-sizing: border-box;
+}
+
+/* Reaplica apenas o que já estava certo no menu */
+#div000 {
+    width: 100%;
+    height: 8.625rem;
+    display: flex;
+    align-items: center;
+}
+
+.div111 {
+    margin-left: 23rem;
+    margin-bottom: 1rem;
+}
+
+.div333 {
+    border: solid 1px #08A4E2;
+    color: #08A4E2;
+}
+
+#imgLogo1 {
+    margin-left: 18.313rem;
+}
+
+#imglogo2 {
+    width: 4.688rem;
+    height: 4.688rem;
+}
